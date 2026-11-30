@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dev.nexusstorage.StorageRulesTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-30T20:17:29.936Z" hostname="runnervm3lb7s" time="0.303">
+  <properties/>
+  <testcase name="colourFrequenciesGive4096SharedAndPrivateKeys()" classname="dev.nexusstorage.StorageRulesTest" time="0.026"/>
+  <testcase name="padGeometryIsViewerRelativeAndInvertible()" classname="dev.nexusstorage.StorageRulesTest" time="0.007"/>
+  <testcase name="tiersAreFasterThanVanilla()" classname="dev.nexusstorage.StorageRulesTest" time="0.002"/>
+  <testcase name="mostCommonItemPicksBiggestTotal()" classname="dev.nexusstorage.StorageRulesTest" time="0.262"/>
+  <testcase name="filtersWhitelistAndBlacklist()" classname="dev.nexusstorage.StorageRulesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
