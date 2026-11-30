@@ -1,0 +1,51 @@
+[SIZE=6][B]NexusStorage[/B][/SIZE]
+[I]Colour-linked chests, faster hoppers, auto-crafting and a beam-free beacon. No client mods.[/I]
+
+[SIZE=5][B]What it adds[/B][/SIZE]
+[LIST]
+[*][B]Quantum Chest[/B] - three coloured pads on top form a code. Every chest with the same code shares one 27-slot inventory. 16 colours per pad gives 4,096 codes. Optional private mode, and it shows its most common item on the front.
+[*][B]Turbo Hopper[/B] (tiers I, II, III) - 5, 10 and 40 items per second against 2.5 for a vanilla hopper. Whitelist or blacklist filter. Picks up dropped items like a vanilla hopper.
+[*][B]Auto Fabricator[/B] - set a 3x3 recipe in the normal crafting window. It crafts from the container above into the container below.
+[*][B]Stasis Beacon[/B] - works like a vanilla beacon (pyramid levels, effects, range, duration) but has no beam and does not need open sky.
+[*][B]Calibrator[/B] - left-click any NexusStorage block to open its panel. Handy on mobile and Bedrock, where sneak-clicking is awkward.
+[/LIST]
+Vanilla chests, barrels and hoppers are never touched. Everything is a vanilla block with a custom look from a resource pack [B]bundled inside the plugin[/B].
+
+[SIZE=5][B]Requirements[/B][/SIZE]
+Paper (or a Paper fork) 1.21.4 or newer, Java 21. Built against the 1.21.8 API.
+
+[SIZE=5][B]Crafting[/B][/SIZE]
+[LIST]
+[*]Quantum Chest: obsidian ring, Eye of Ender on top, Barrel in the middle
+[*]Turbo Hopper I: gold ingots and redstone around a Hopper
+[*]Turbo Hopper II: diamonds and redstone blocks around a Turbo Hopper I
+[*]Turbo Hopper III: netherite ingots and redstone blocks around a Turbo Hopper II
+[*]Auto Fabricator: iron, redstone, Crafting Table, Dropper
+[*]Stasis Beacon: vanilla Beacon + Eye of Ender
+[*]Calibrator: iron ingots and a stick
+[/LIST]
+
+[SIZE=5][B]Commands and permissions[/B][/SIZE]
+[LIST]
+[*][B]/nexus panel[/B] - open the panel of the block you are looking at (nexusstorage.panel, default: everyone)
+[*][B]/nexus give <player> <ender|hopper1|hopper2|hopper3|crafter|calibrator|beacon> [amount][/B] - nexusstorage.admin (default: op)
+[*]nexusstorage.use, .place, .craft, .calibrator, .private - default: everyone
+[*]nexusstorage.bypass - open other players' private chests (default: op)
+[*]nexusstorage.* - everything (default: op)
+[/LIST]
+
+[SIZE=5][B]Resource pack[/B][/SIZE]
+The textures are inside the jar. On every start the plugin writes [B]plugins/NexusStorage/NexusStorage-ResourcePack.zip[/B]. Use it one of three ways:
+[LIST=1]
+[*]Let the plugin serve and send it: set resource-pack.host.enabled to true in config.yml, open port 8123 and set resource-pack.public-url.
+[*]Merge the zip into your own server pack.
+[*]Host the zip yourself and use server.properties.
+[/LIST]
+Without the pack the blocks still work and look like their vanilla base blocks.
+
+[SIZE=5][B]Notes[/B][/SIZE]
+[LIST]
+[*]Data is saved in plugins/NexusStorage/ and written every few seconds when something changed.
+[*]Bedrock players on Geyser see the menus as normal chest screens.
+[*]First release: compiled and unit-tested, please report problems with your server version.
+[/LIST]
