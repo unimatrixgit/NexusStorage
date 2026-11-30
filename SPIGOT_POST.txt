@@ -1,5 +1,7 @@
 [SIZE=6][B]NexusStorage[/B][/SIZE]
-[I]Colour-linked chests, faster hoppers, auto-crafting and a beam-free beacon. No client mods.[/I]
+[I]Linked storage, fast hoppers, auto-crafting. Bedrock-friendly.[/I]
+
+[B]Linked chests, three hopper speed tiers with filters, an auto-crafter and a beam-free beacon. No client mods needed, and the resource pack is built in.[/B]
 
 [SIZE=5][B]What it adds[/B][/SIZE]
 [LIST]
@@ -47,5 +49,5 @@ Without the pack the blocks still work and look like their vanilla base blocks.
 [LIST]
 [*]Data is saved in plugins/NexusStorage/ and written every few seconds when something changed.
 [*]Bedrock players on Geyser see the menus as normal chest screens.
-[*]First release: compiled and unit-tested, please report problems with your server version.
+[*]First release: compiled and unit-tested, but not yet played on a live server. Please report problems along with your server version.
 [/LIST]
